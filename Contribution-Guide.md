@@ -1,1 +1,1 @@
-Welcome to the Ko-language wiki!
+### How to add issues 
