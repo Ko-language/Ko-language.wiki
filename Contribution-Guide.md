@@ -5,15 +5,16 @@
 
 * **The title of the issue should be as follows.**
 
-    [Filename to be revised] : [Summary of Issues]
+      [Filename to be revised] : [Summary of Issues]
 
-    e.g ) Hello.g4 : Add unary operator
+      e.g ) Hello.g4 : Add unary operator
 
  
 * **The content must include why the code has to be modified and etc.**
 
 
-     
+* **After completing the issue, please assign a right label to the issue.** (Bug, Enhancement, Question, etc.)
+
 
 *** 
 
