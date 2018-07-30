@@ -13,7 +13,8 @@
 * **The content must include why the code has to be modified and etc.**
 
 
-* **After completing the issue, please assign a right label to the issue.** (Bug, Enhancement, Question, etc.)
+* **After completing the issue, please assign a right label to the issue.**  
+   (Bug, Enhancement, Question, etc.)
 
 
 *** 
