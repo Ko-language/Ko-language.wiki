@@ -7,7 +7,7 @@
   <a href=temp> Writing sentence </a>
 </li>
 <li>
-  <a href=temp> Naming Rule </a>
+  <a href="https://github.com/gayeon1025/Ko-language/wiki/Coding-convention#naming-rule"> Naming Rule </a>
 </li>
 <li>
   <a href="https://github.com/gayeon1025/Ko-language/wiki/Coding-convention#comment--"> Comment </a>
