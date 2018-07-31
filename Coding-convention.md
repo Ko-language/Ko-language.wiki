@@ -1,7 +1,7 @@
 ## Index
  
 <li>
-  <a href="indent"> Indent </a>
+  <a href="https://github.com/gayeon1025/Ko-language/wiki/Coding-convention#-indent-"> Indent </a>
 </li>  
 <li>
   <a href=temp> Naming Rule </a>
