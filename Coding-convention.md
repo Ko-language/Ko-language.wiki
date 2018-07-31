@@ -10,7 +10,7 @@
   <a href=temp> Naming Rule </a>
 </li>
 <li>
-  <a href=temp> Comment </a>
+  <a href="https://github.com/gayeon1025/Ko-language/wiki/Coding-convention#comment--"> Comment </a>
 </li>
 
 ## Indent
