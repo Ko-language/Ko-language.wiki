@@ -4,7 +4,7 @@
   <a href="https://github.com/gayeon1025/Ko-language/wiki/Coding-convention#-indent-"> Indent </a>
 </li>  
 <li>
-  <a href=temp> Writing sentence </a>
+  <a href="https://github.com/gayeon1025/Ko-language/wiki/Coding-convention#writing-sentence"> Writing sentence </a>
 </li>
 <li>
   <a href="https://github.com/gayeon1025/Ko-language/wiki/Coding-convention#naming-rule"> Naming Rule </a>
